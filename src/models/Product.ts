@@ -8,15 +8,18 @@ export class Product {
         this.price = price;
         this.sku = sku;
     }
+
+    //  Method to return a formatted string with the product's details
+    displayDetails(): string {
+        return `${this.name} costs $${this.price}`;
+    } 
+
+    // Method to calculate the final price of the product with 10% tax
+    getPriceWithTax(): number {
+        return this.price * 1.1; 
+    }
+
 }
 
-// A method that returns a formatted string with the product's details
-function displayDetails(productID: Product): string {
-    return `${productID.name} costs $${productID.price}`;
-} 
 
-// A stand alone method that calculates the final price of the product with tax
-function getPriceWithTax(productID:Product): number {
-    return productID.price * 1.0; // 10% tax rate
-}
 
